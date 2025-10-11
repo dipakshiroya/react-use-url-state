@@ -121,18 +121,3 @@ export default function FilterApp() {
 ## License
 
 MIT © Dipak Shiroya
-
-
----
-
-This README includes:
-
-- Quick `?q=...` example (easy to test immediately)  
-- Advanced nested filter example  
-- Explains how the hook works  
-
----
-
-If you want, I can **also create a ready-to-open StackBlitz link** where this example is live so users can test it instantly without installing anything. This is really useful for an npm package README.  
-
-Do you want me to do that?

@@ -1,6 +1,6 @@
 {
     "name": "@dipakshiroya/react-use-url-state",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "A smart React hook to sync deeply nested state with the URL query or hash with schema validation, versioning, and debounced updates.",
     "main": "dist/index.cjs",
     "module": "dist/index.mjs",
